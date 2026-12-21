@@ -235,22 +235,19 @@ kramdown:
       start_line: 1
 
 # Includes & excludes
-include: ["_pages", "_scripts"]
+include: ["_pages"]
+# , "_scripts"
 exclude:
   - AGENTS.md
   - al-folio-upgrade-report.md
   - bin/
   - CLAUDE.md
-  # - CONTRIBUTING.md
-  # - CUSTOMIZE.md
   - Dockerfile
   - docker-compose.yml
   - docker-compose-slim.yml
   - docs/
-  - FAQ.md
   - Gemfile
   - Gemfile.lock
-  # - INSTALL.md
   - LICENSE
   - lighthouse_results/
   - package.json
@@ -334,7 +331,8 @@ jekyll-minifier:
   # breaking every spacing/positioning utility (e.g. .fixed-top -> broken navbar). Disable it.
   compress_css: false
   # JS minification is delegated to jekyll-terser (compress_javascript above is false).
-  exclude: ["robots.txt", "assets/js/search/*.js"]
+  exclude: ["robots.txt"]
+  # , "assets/js/search/*.js"
 
 # -----------------------------------------------------------------------------
 # Terser
@@ -482,10 +480,6 @@ lazy_loading_images: true # enables lazy loading of images (recommended)
 # Optional Features
 # -----------------------------------------------------------------------------
 
-# enable_google_analytics: false # enables google analytics
-# enable_cronitor_analytics: false # enables cronitor RUM analytics
-# enable_pirsch_analytics: false # enables Pirsch analytics (https://pirsch.io/)
-# enable_openpanel_analytics: false # enables Openpanel analytics (https://openpanel.dev/)
 enable_google_verification: false # enables google site verification
 enable_bing_verification: false # enables bing site verification
 enable_cookie_consent: false # enables GDPR-compliant cookie consent dialog (https://github.com/orestbida/cookieconsent)
