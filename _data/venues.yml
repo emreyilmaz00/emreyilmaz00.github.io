@@ -28,6 +28,6 @@
 "Vision":
   color: "#009f36"
   
-# "AIAAJ":
-#  url: https://arc.aiaa.org/journal/aiaaj
-#  color: "#000082"
+"AIAAJ":
+  url: https://arc.aiaa.org/journal/aiaaj
+  color: "#000082"
