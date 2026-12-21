@@ -4,6 +4,4 @@ title: news
 permalink: /news/
 ---
 
-{% comment %}
- {% include news.liquid %}
-{% comment %} 
+{% include news.liquid %}
