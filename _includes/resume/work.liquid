@@ -34,7 +34,7 @@
             {% assign endDate = content.endDate | split: '-' | slice: 0, 2 | join: '.' | default: 'Present' %}
             {% assign date = startDate | append: ' - ' | append: endDate %}
           {% else %}
-            {% assign date = content.startDate %}
+            {% assign date = %}
           {% endif %}
           <table class="table-cv mx-auto">
             <tbody>
