@@ -3,17 +3,27 @@
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
   }
-  ul.items {
-    list-style: none;
-    padding-left: 0;
+  .cv-list,
+  .cv-list ul {
+    list-style: none !important;
   }
-  ul.items li::before,
-  ul.items li::marker {
-    content: none;
+  .cv-list ul {
+    padding-left: 0 !important;
+  }
+  .cv-list li {
+    list-style: none !important;
+    background-image: none !important;
+  }
+  .cv-list li::before,
+  .cv-list li::after {
+    content: none !important;
+  }
+  .cv-list li::marker {
+    content: "" !important;
   }
 </style>
 
-<ul class="card-text font-weight-light list-group list-group-flush">
+<ul class="cv-list card-text font-weight-light list-group list-group-flush">
   {% assign work = data[1] | sort: 'startDate' | reverse %}
   {% for content in work %}
     <li class="list-group-item">
