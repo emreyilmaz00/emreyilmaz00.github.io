@@ -24,7 +24,14 @@
 </style>
 
 <ul class="cv-list card-text font-weight-light list-group list-group-flush">
-  {% assign work = data[1] | sort: 'startDate' | reverse %}
+{% assign sorted = data[1] | sort: 'startDate' | reverse %}
+
+{% assign missing = sorted | where_exp: "item", "item.endDate == nil" %}
+{% assign blank = sorted | where_exp: "item", "item.endDate == ''" %}
+{% assign present = sorted | where_exp: "item", "item.endDate == 'Present'" %}
+{% assign past = sorted | where_exp: "item", "item.endDate != nil" | where_exp: "item", "item.endDate != ''" | where_exp: "item", "item.endDate != 'Present'" %}
+
+{% assign work = present | concat: missing | concat: blank | concat: past %}
   {% for content in work %}
     <li class="list-group-item">
       <div class="row">
