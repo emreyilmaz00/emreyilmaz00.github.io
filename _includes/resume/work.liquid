@@ -31,7 +31,7 @@
 {% assign present = sorted | where_exp: "item", "item.endDate == 'Present'" %}
 {% assign past = sorted | where_exp: "item", "item.endDate != nil" | where_exp: "item", "item.endDate != ''" | where_exp: "item", "item.endDate != 'Present'" %}
 
-{% assign work = present | concat: missing | concat: blank | concat: past %}
+{% assign work = present | append: missing | append: blank | append: past %}
   {% for content in work %}
     <li class="list-group-item">
       <div class="row">
