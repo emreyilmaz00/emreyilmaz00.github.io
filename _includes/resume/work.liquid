@@ -24,9 +24,7 @@
 </style>
 
 <ul class="cv-list card-text font-weight-light list-group list-group-flush">
-{% assign sorted = data[1] | sort: 'startDate' | reverse %}
-{% assign work = sorted | where_exp: "item", "item.endDate == 'Present'" %}
-
+{% assign work = data[1] | sort: 'startDate' | reverse %}
   {% for content in work %}
     <li class="list-group-item">
       <div class="row">
