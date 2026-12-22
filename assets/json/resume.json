@@ -36,7 +36,7 @@
       "position": "Academic Guest",
       "url": "https://math.ethz.ch/sam",
       "startDate": "2026",
-      "endDate": "Spring-Summer",
+      "endDate": "",
       "summary": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "location": "Atlanta, GA, USA",
       "url": "https://www.gatech.edu/",
-      "studyType": "PhD, Aerospace Engineering, Georgia Institute of Technology",
+      "studyType": "PhD, Georgia Institute of Technology, Aerospace Engineering",
       "startDate": "2014",
       "endDate": "2023",
       "institution": "",
@@ -79,7 +79,7 @@
     {
       "location": "Ankara, Turkey",
       "url": "https://www.metu.edu.tr/",
-      "studyType": "MSc, Aerospace Engineering, Middle East Technical University",
+      "studyType": "MSc, Middle East Technical University, Aerospace Engineering",
       "startDate": "2011",
       "endDate": "2014",
       "institution": "",
@@ -90,7 +90,7 @@
     {
       "location": "Ankara, Turkey",
       "url": "https://www.metu.edu.tr/",
-      "studyType": "BSc, Aerospace Engineering, Middle East Technical University",
+      "studyType": "BSc, Middle East Technical University, Aerospace Engineering",
       "startDate": "2006",
       "endDate": "2011",
       "institution": "",
