@@ -1,0 +1,64 @@
+<style>
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  .cv-list,
+  .cv-list ul {
+    list-style: none !important;
+  }
+  .cv-list ul {
+    padding-left: 0 !important;
+  }
+  .cv-list li {
+    list-style: none !important;
+    background-image: none !important;
+  }
+  .cv-list li::before,
+  .cv-list li::after {
+    content: none !important;
+  }
+  .cv-list li::marker {
+    content: "" !important;
+  }
+  .cv-list .thumb-column figure {
+    margin: 0;
+  }
+  .cv-list .thumb-column img {
+    width: 100%;
+    height: auto;
+  }
+</style>
+
+<ul class="cv-list card-text font-weight-light list-group list-group-flush">
+  {% assign review = data[1] | sort: 'startDate' | reverse %}
+  {% for content in review %}
+    <li class="list-group-item">
+      <div class="row align-items-center">
+        <div class="col-3 col-md-2 text-center thumb-column">
+          {% if site.enable_publication_thumbnails and content.preview %}
+            {% if content.preview contains '://' %}
+              <img class="preview z-depth-1 rounded" src="{{ content.preview }}" alt="{{ content.name }}">
+            {% else %}
+              {% assign entry_path = content.preview | prepend: '/assets/img/publication_preview/' %}
+              {%
+                include figure.liquid
+                loading="eager"
+                path=entry_path
+                sizes="200px"
+                class="preview z-depth-1 rounded"
+                zoomable=true
+                alt=content.name
+              %}
+            {% endif %}
+          {% endif %}
+        </div>
+        <div class="col-9 col-md-10">
+          <div class="list-group-category">
+            <a href="{{ content.url | default: '#' }}">{{ content.name }}</a>
+          </div>
+        </div>
+      </div>
+    </li>
+  {% endfor %}
+</ul>
