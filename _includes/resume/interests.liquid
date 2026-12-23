@@ -1,9 +1,5 @@
-{% comment %}
-  Unified interests entry renderer for both formats
-{% endcomment %}
-
 <div class="card-text font-weight-light">
-  {% for entry in entries %}
+  {% for entry in data[1] %}
     <div class="interest-item">
       {% if entry.icon %}
         <i class="{{ entry.icon }}"></i>
