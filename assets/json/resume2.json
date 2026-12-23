@@ -1,6 +1,14 @@
 {
   "review": [
     {
+      "name": "IEEE Transactions on Aerospace and Electronic Systems",
+      "date": "",
+      "issuer": "IEEE",
+      "url": "https://ieee-aess.org/publications/taes",
+      "icon": "fa-solid fa-hashtag",
+      "preview": "ieee_taes.png"
+    },  
+    {
       "name": "IEEE Transactions on Cybernetics",
       "date": "",
       "issuer": "IEEE",
