@@ -6,17 +6,16 @@ description:
 nav: true
 nav_order: 6
 calendar: false
-toc:
-  sidebar: left
+
 ---
 
 This page displays a collection of courses for which I served as graduate teaching assistant (GTA) or lab assistant.
 
 
 ### Teaching Assistant (Georgia Tech) <br/> 
-  - Control System Design Lab <a href="https://sankar.gatech.edu/UG.Courses/AE4525.pdf">[AE 4525]</a> (Fall'14 and Spring'15) 
-  - Dynamics <a href="https://ae.gatech.edu/sites/default/files/file/2022/12/AE%202220%20Syllabus-Dynamics.pdf">[AE 2220]</a> (Fall'15)
   - Rotorcraft Design <a href="https://ae.gatech.edu/sites/default/files/file/2022/12/AE%204343%20Syllabus-Rotocraft%20Design.pdf">[AE 4343]</a> (Fall'22)  
+  - Dynamics <a href="https://ae.gatech.edu/sites/default/files/file/2022/12/AE%202220%20Syllabus-Dynamics.pdf">[AE 2220]</a> (Fall'15)
+  - Control System Design Lab <a href="https://sankar.gatech.edu/UG.Courses/AE4525.pdf">[AE 4525]</a> (Fall'14 and Spring'15) 
 
 ### Teaching Assistant (METU) <br/>
   - Introduction to Aircraft Performance <a href="http://ae.metu.edu.tr/~ae172/17/AE172Spring2017SyllabusKutay.pdf">[AE 172]</a> (Fall'12 and Fall'13)
@@ -29,6 +28,9 @@ This page displays a collection of courses for which I served as graduate teachi
 
 
 {% comment %}
+toc:
+  sidebar: left
+
 {% include courses.liquid %}
 
 {% include calendar.liquid calendar_id='test at gmail.com' timezone='Asia/Shanghai' %}
