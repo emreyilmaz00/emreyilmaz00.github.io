@@ -1,6 +1,6 @@
 ---
 layout: course
-title: Dynamics
+title: Dynamics [AE2220] (GTA)
 description: This course covers the foundational aspects of dynamics. 
 instructor:
 year: 2015
