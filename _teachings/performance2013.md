@@ -2,10 +2,10 @@
 layout: course
 title: Introduction to Aircraft Performance
 description: This course covers the foundational aspects of aircraft performance. 
-instructor: Middle East Technical University
+instructor: 
 year: 2013
 term: Spring
-location: 
+location: Middle East Technical University
 time: 
 course_id: intro-to-performance-13
 schedule:
@@ -89,9 +89,3 @@ This course provides a comprehensive introduction to data science principles and
 
 - "Python for Data Analysis" by Wes McKinney
 - "Data Science from Scratch" by Joel Grus
-
-## Grading
-
-- Assignments: 50%
-- Project: 40%
-- Participation: 10%
