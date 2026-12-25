@@ -1,6 +1,6 @@
 ---
 layout: course
-title: [METU,AE-372] Flight Mechanics (Lab Assistant)
+title: [METU: AE-372] Flight Mechanics (Lab Assistant)
 description: This course covers the foundational aspects of flight mechanics.
 instructor: 
 year: 2013
