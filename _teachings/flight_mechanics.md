@@ -1,13 +1,13 @@
 ---
 layout: course
-title: Data Science Fundamentals
-description: This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.
-instructor: Prof. Data
-year: 2024
+title: Flight Mechanics
+description: This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization.
+instructor: Middle East Technical University
+year: 2013
 term: Spring
-location: Science Building, Room 202
-time: Mondays and Wednesdays, 2:00-3:30 PM
-course_id: data-science-fundamentals
+location: 
+time: 
+course_id: flight-mechanics
 schedule:
   - week: 1
     date: Feb 5
@@ -15,7 +15,7 @@ schedule:
     description: Overview of the data science workflow and key concepts.
     materials:
       - name: Syllabus
-        url: /assets/pdf/example_pdf.pdf
+        url: https://ocw.metu.edu.tr/pluginfile.php/24002/mod_resource/content/1/Syll_2017.pdf
       - name: Slides
         url: /assets/pdf/example_pdf.pdf
 
