@@ -2,20 +2,20 @@
 layout: course
 title: Rotorcraft Design
 description: This course provides an introduction to rotorcraft design and aeromechanics.
-instructor: Chance McColl
+instructor: Georgia Institute of Technology
 year: 2022
 term: Fall
 location: Main Campus, Room 301
 time: Tuesdays and Thursdays, 10:00-11:30 AM
 course_id: rotorcraft-design
-schedule:
+schedule: 
   - week: 1
     date: Sept 5
     topic: Course Introduction
     description: Overview of machine learning, course structure, and expectations.
     materials:
       - name: Syllabus
-        url: /assets/pdf/example_pdf.pdf
+        url: https://ae.gatech.edu/sites/default/files/file/2022/12/AE%204343%20Syllabus-Rotocraft%20Design.pdf
       - name: Slides
         url: /assets/pdf/example_pdf.pdf
 
