@@ -2,10 +2,10 @@
 layout: course
 title: Dynamics
 description: This course covers the foundational aspects of dynamics. 
-instructor: Middle East Technical University
+instructor: Georgia Institute of Technology
 year: 2015
 term: Fall
-location: Georgia Institute of Technology
+location: 
 time:
 course_id: dynamics-undergrad
 schedule:
@@ -15,7 +15,7 @@ schedule:
     description: Overview of the data science workflow and key concepts.
     materials:
       - name: Syllabus
-        url: /assets/pdf/example_pdf.pdf
+        url: https://ae.gatech.edu/sites/default/files/file/2022/12/AE%202220%20Syllabus-Dynamics.pdf
       - name: Slides
         url: /assets/pdf/example_pdf.pdf
 
