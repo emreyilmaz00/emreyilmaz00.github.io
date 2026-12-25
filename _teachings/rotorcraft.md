@@ -10,48 +10,13 @@ location: Georgia Institute of Technology
 time: 
 course_id: rotorcraft-design
 schedule: 
-  - week: 1
-    date: Sept 5
+  - week: 0
+    date: 
     topic: Course Introduction
-    description: Overview of machine learning, course structure, and expectations.
+    description: Overview of course structure and expectations.
     materials:
       - name: Syllabus
         url: https://ae.gatech.edu/sites/default/files/file/2022/12/AE%204343%20Syllabus-Rotocraft%20Design.pdf
-
-  - week: 2
-    date: Sept 12
-    topic: Linear Regression
-    description: Introduction to linear regression, gradient descent, and model evaluation.
-
-  - week: 3
-    date: Sept 19
-    topic: Classification
-    description: Logistic regression, decision boundaries, and multi-class classification.
-
-  - week: 4
-    date: Sept 26
-    topic: Decision Trees and Random Forests
-    description: Tree-based methods, ensemble learning, and feature importance.
-
-  - week: 5
-    date: Oct 3
-    topic: Support Vector Machines
-    description: Margin maximization, kernel methods, and support vectors.
-
-  - week: 6
-    date: Oct 10
-    topic: Midterm Exam
-    description: Covers weeks 1-5.
-
-  - week: 7
-    date: Oct 17
-    topic: Neural Networks Fundamentals
-    description: Perceptrons, multilayer networks, and backpropagation.
-
-  - week: 8
-    date: Oct 24
-    topic: Deep Learning
-    description: Convolutional neural networks, recurrent neural networks, and applications.
 
 ---
 
