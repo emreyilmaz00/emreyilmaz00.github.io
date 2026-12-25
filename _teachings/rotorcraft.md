@@ -87,7 +87,8 @@ schedule:
 
 ## Course Overview
 
-This introductory course on machine learning covers fundamental concepts and algorithms in the field. By the end of this course, students will be able to:
+This introductory course on rotorcraft design covers fundamental concepts and algorithms in the field. 
+By the end of this course, students will be able to:
 
 - Understand key machine learning paradigms and concepts
 - Implement basic machine learning algorithms
@@ -105,9 +106,3 @@ This introductory course on machine learning covers fundamental concepts and alg
 - Primary: "Machine Learning: A Probabilistic Perspective" by Kevin Murphy
 - Reference: "Pattern Recognition and Machine Learning" by Christopher Bishop
 
-## Grading
-
-- Assignments: 40%
-- Midterm Exam: 20%
-- Final Project: 30%
-- Participation: 10%
