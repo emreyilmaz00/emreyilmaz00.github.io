@@ -1,6 +1,6 @@
 ---
 layout: course
-title: Introduction to Aircraft Performance
+title: Introduction to Aircraft Performance (GTA, Lab assistant)
 description: This course covers the foundational aspects of aircraft performance. 
 instructor: 
 year: 2013
