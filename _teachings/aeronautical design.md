@@ -1,7 +1,7 @@
 ---
 layout: course
-title: Aeronautical Design
-description: This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. 
+title: Aeronautical Design (GTA)
+description: This course covers the foundational aspects of aeronautical design. 
 instructor: Middle East Technical University
 year: 2012
 term: Fall
