@@ -6,7 +6,8 @@ description:
 nav: true
 nav_order: 6
 calendar: false
-
+toc:
+  sidebar: left
 ---
 
 This page displays a collection of courses for which I served as graduate teaching assistant (GTA) or lab assistant.
@@ -29,8 +30,7 @@ This page displays a collection of courses for which I served as graduate teachi
 
 
 {% comment %}
-toc:
-  sidebar: left
+
 
 
 {% include calendar.liquid calendar_id='test at gmail.com' timezone='Asia/Shanghai' %}
