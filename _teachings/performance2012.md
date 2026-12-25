@@ -1,6 +1,6 @@
 ---
 layout: course
-title: METU: Introduction to Aircraft Performance [AE-172] (GTA, Lab assistant)
+title: (METU) Introduction to Aircraft Performance [AE-172] (GTA, Lab assistant)
 description: This course covers the foundational aspects of aircraft performance.
 instructor: 
 year: 2012
