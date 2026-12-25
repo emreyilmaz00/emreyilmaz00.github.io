@@ -2,11 +2,11 @@
 layout: course
 title: Introduction to Aircraft Performance (GTA, Lab assistant)
 description: This course covers the foundational aspects of aircraft performance. 
-instructor: Middle East Technical University
+instructor: 
 year: 2012
 term: Spring
 location: Middle East Technical University
-time: Mondays and Wednesdays, 2:00-3:30 PM
+time: 
 course_id: intro-to-performance-12
 schedule:
   - week: 1
