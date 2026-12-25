@@ -11,6 +11,7 @@ calendar: false
 
 This page displays a collection of courses for which I served as graduate teaching assistant (GTA) or lab assistant.
 
+{% include courses.liquid %}
 
 ### Teaching Assistant (Georgia Tech) <br/> 
   - Rotorcraft Design <a href="https://ae.gatech.edu/sites/default/files/file/2022/12/AE%204343%20Syllabus-Rotocraft%20Design.pdf">[AE 4343]</a> (Fall'22)  
@@ -31,7 +32,6 @@ This page displays a collection of courses for which I served as graduate teachi
 toc:
   sidebar: left
 
-{% include courses.liquid %}
 
 {% include calendar.liquid calendar_id='test at gmail.com' timezone='Asia/Shanghai' %}
 {% endcomment %}
