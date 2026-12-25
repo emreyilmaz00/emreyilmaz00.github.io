@@ -1,13 +1,13 @@
 ---
 layout: course
-title: Introduction to Machine Learning
-description: This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.
-instructor: Prof. Example
-year: 2023
-term: Fall
-location: Main Campus, Room 301
-time: Tuesdays and Thursdays, 10:00-11:30 AM
-course_id: intro-machine-learning
+title: Automatic Control Systems
+description: This course provides an introduction to classical control theory and applications.
+instructor: Middle East Technical University
+year: 2013
+term: Spring
+location: 
+time: 
+course_id: metu-ae383-control
 schedule:
   - week: 1
     date: Sept 5
@@ -15,7 +15,7 @@ schedule:
     description: Overview of machine learning, course structure, and expectations.
     materials:
       - name: Syllabus
-        url: /assets/pdf/example_pdf.pdf
+        url: https://www.ae.metu.edu.tr/under/courses/ae384.html
       - name: Slides
         url: /assets/pdf/example_pdf.pdf
 
