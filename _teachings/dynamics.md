@@ -2,10 +2,10 @@
 layout: course
 title: Dynamics
 description: This course covers the foundational aspects of dynamics. 
-instructor: Georgia Institute of Technology
+instructor:
 year: 2015
 term: Fall
-location: 
+location:  Georgia Institute of Technology
 time:
 course_id: dynamics-undergrad
 schedule:
