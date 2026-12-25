@@ -5,8 +5,8 @@ description: This course covers the foundational aspects of aircraft performance
 instructor: Middle East Technical University
 year: 2013
 term: Spring
-location: Middle East Technical University
-time: Mondays and Wednesdays, 2:00-3:30 PM
+location: 
+time: 
 course_id: intro-to-performance-13
 schedule:
   - week: 1
@@ -15,7 +15,7 @@ schedule:
     description: Overview of the data science workflow and key concepts.
     materials:
       - name: Syllabus
-        url: /assets/pdf/example_pdf.pdf
+        url: https://www.ae.metu.edu.tr/under/courses/ae172.html
       - name: Slides
         url: /assets/pdf/example_pdf.pdf
 
