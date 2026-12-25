@@ -15,7 +15,7 @@ schedule:
     materials:
       - name: Syllabus
         url: https://ocw.metu.edu.tr/pluginfile.php/24002/mod_resource/content/1/Syll_2017.pdf
-
+---
 ## Course Overview
 
 This course provides a comprehensive introduction to data science principles and practices. Students will:
