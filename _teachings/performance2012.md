@@ -1,7 +1,7 @@
 ---
 layout: course
-title: Introduction to Aircraft Performance (GTA, Lab assistant)
-description: This course covers the foundational aspects of aircraft performance. 
+title: METU: Introduction to Aircraft Performance [AE-172] (GTA, Lab assistant)
+description: This course covers the foundational aspects of aircraft performance.
 instructor: 
 year: 2012
 term: Spring
@@ -16,68 +16,16 @@ schedule:
     materials:
       - name: Syllabus
         url: https://www.ae.metu.edu.tr/under/courses/ae172.html
-      - name: Slides
-        url: /assets/pdf/example_pdf.pdf
 
-  - week: 2
-    date: Feb 12
-    topic: Data Collection and APIs
-    description: Methods for collecting data through APIs, web scraping, and databases.
-    materials:
-      - name: Lecture Notes
-        url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 1
-        url: /assets/pdf/example_pdf.pdf
-
-  - week: 3
-    date: Feb 19
-    topic: Data Cleaning and Preprocessing
-    description: Techniques for handling missing values, outliers, and data transformation.
-    materials:
-      - name: Lecture Notes
-        url: /assets/pdf/example_pdf.pdf
-      - name: Coding Lab
-        url: https://github.com/
-
-  - week: 4
-    date: Feb 26
-    topic: Exploratory Data Analysis
-    description: Descriptive statistics, visualization, and pattern discovery.
-    materials:
-      - name: Lecture Notes
-        url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 2
-        url: /assets/pdf/example_pdf.pdf
-
-  - week: 5
-    date: Mar 4
-    topic: Statistical Analysis
-    description: Hypothesis testing, confidence intervals, and statistical inference.
-    materials:
-      - name: Lecture Notes
-        url: /assets/pdf/example_pdf.pdf
-      - name: Review Materials
-        url: /assets/pdf/example_pdf.pdf
-
-  - week: 6
-    date: Mar 11
-    topic: Data Visualization
-    description: Principles and tools for effective data visualization.
-    materials:
-      - name: Lecture Notes
-        url: /assets/pdf/example_pdf.pdf
-      - name: Assignment 3
-        url: /assets/pdf/example_pdf.pdf
 ---
 
 ## Course Overview
 
-This course provides a comprehensive introduction to data science principles and practices. Students will:
+This course provides a comprehensive introduction to aircraft performance and design. Students will:
 
-- Learn the end-to-end data science workflow
-- Gain practical experience with data manipulation tools
-- Develop skills in data visualization and communication
-- Apply statistical methods to derive insights from data
+- Learn elements and functions of basic aircraft configuration.
+- Learn the basic concepts of aircraft performance and design.
+
 
 ## Prerequisites
 
@@ -87,6 +35,6 @@ This course provides a comprehensive introduction to data science principles and
 
 ## Textbooks
 
-- "Python for Data Analysis" by Wes McKinney
-- "Data Science from Scratch" by Joel Grus
+- "Aircraft Performance and Design" by John D. Anderson
+- "Introduction to Flight" by John D. Anderson
 
