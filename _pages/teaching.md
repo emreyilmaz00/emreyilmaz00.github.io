@@ -12,8 +12,6 @@ toc:
 
 This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
 
-```{% include calendar.liquid calendar_id='test at gmail.com' timezone='Asia/Shanghai' %}```
-
 {% include courses.liquid %}
 
 ### Teaching Assistant (Georgia Tech) <br/> 
@@ -29,3 +27,7 @@ This page displays a collection of courses with detailed schedules, materials, a
 ### <i> Supporting Lab Assistant </i> 
    - Flight Dynamics <a href="https://ocw.metu.edu.tr/pluginfile.php/24002/mod_resource/content/1/Syll_2017.pdf">[AE 372]</a>
    - Aerospace Engineering Laboratory <a href="https://catalog.metu.edu.tr/course.php?prog=572&course_code=5720410">[AE 410]</a>
+
+{% comment %}
+{% include calendar.liquid calendar_id='test at gmail.com' timezone='Asia/Shanghai' %}
+{% endcomment %}
