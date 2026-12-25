@@ -1,13 +1,13 @@
 ---
 layout: course
 title: Rotorcraft Design
-description: This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.
+description: This course provides an introduction to rotorcraft design and aeromechanics.
 instructor: Chance McColl
-year: 2023
+year: 2022
 term: Fall
 location: Main Campus, Room 301
 time: Tuesdays and Thursdays, 10:00-11:30 AM
-course_id: intro-machine-learning
+course_id: rotorcraft-design
 schedule:
   - week: 1
     date: Sept 5
