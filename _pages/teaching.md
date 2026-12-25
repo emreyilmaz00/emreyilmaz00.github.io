@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Course descriptions for which I served as teaching assistant
+description: 
 nav: true
 nav_order: 6
 calendar: false
@@ -10,7 +10,7 @@ toc:
   sidebar: left
 ---
 
-This page displays a collection of courses with resources.
+This page displays a collection of courses for which I served as graduate teaching assistant (GTA) or lab assistant.
 
 {% include courses.liquid %}
 
