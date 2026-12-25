@@ -5,8 +5,8 @@ description: This course provides an introduction to classical control theory an
 instructor: Middle East Technical University
 year: 2013
 term: Spring
-location: 
-time: 
+location:
+time:
 course_id: metu-ae383-control
 schedule:
   - week: 1
