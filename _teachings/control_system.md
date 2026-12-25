@@ -1,11 +1,11 @@
 ---
 layout: course
 title: Control System Design Lab [AE 4525]
-description: This course provides an introduction to machine learning concepts, algorithms, and applications.
-instructor: Prof. Example
-year: 2014
-term: Fall
-location: Georgia Institute of Technology
+description: This course provides an introduction to control system design and its applications.
+instructor: Georgia Institute of Technology 
+year: [2014, 2015]
+term: [Fall, Spring]
+location: 
 time:
 course_id: control-system-design-lab
 schedule:
@@ -15,7 +15,7 @@ schedule:
     description: Overview of machine learning, course structure, and expectations.
     materials:
       - name: Syllabus
-        url: /assets/pdf/example_pdf.pdf
+        url: https://sankar.gatech.edu/UG.Courses/AE4525.pdf
       - name: Slides
         url: /assets/pdf/example_pdf.pdf
 
