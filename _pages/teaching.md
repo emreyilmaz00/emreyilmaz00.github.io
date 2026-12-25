@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Course materials, schedules, and resources for classes taught.
+description: Course descriptions for which I served as teaching assistant
 nav: true
 nav_order: 6
 calendar: false
@@ -10,10 +10,12 @@ toc:
   sidebar: left
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+This page displays a collection of courses with resources.
 
 {% include courses.liquid %}
 
+
+{% comment %}
 ### Teaching Assistant (Georgia Tech) <br/> 
   - Control System Design Lab <a href="https://sankar.gatech.edu/UG.Courses/AE4525.pdf">[AE 4525]</a> (Fall'14 and Spring'15) 
   - Dynamics <a href="https://ae.gatech.edu/sites/default/files/file/2022/12/AE%202220%20Syllabus-Dynamics.pdf">[AE 2220]</a> (Fall'15)
@@ -28,6 +30,5 @@ This page displays a collection of courses with detailed schedules, materials, a
    - Flight Dynamics <a href="https://ocw.metu.edu.tr/pluginfile.php/24002/mod_resource/content/1/Syll_2017.pdf">[AE 372]</a>
    - Aerospace Engineering Laboratory <a href="https://catalog.metu.edu.tr/course.php?prog=572&course_code=5720410">[AE 410]</a>
 
-{% comment %}
 {% include calendar.liquid calendar_id='test at gmail.com' timezone='Asia/Shanghai' %}
 {% endcomment %}
