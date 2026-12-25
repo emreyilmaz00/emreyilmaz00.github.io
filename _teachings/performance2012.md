@@ -1,6 +1,6 @@
 ---
 layout: course
-title: Introduction to Aircraft Performance
+title: Introduction to Aircraft Performance (GTA, Lab assistant)
 description: This course covers the foundational aspects of aircraft performance. 
 instructor: Middle East Technical University
 year: 2012
@@ -15,7 +15,7 @@ schedule:
     description: Overview of the data science workflow and key concepts.
     materials:
       - name: Syllabus
-        url: /assets/pdf/example_pdf.pdf
+        url: https://www.ae.metu.edu.tr/under/courses/ae172.html
       - name: Slides
         url: /assets/pdf/example_pdf.pdf
 
