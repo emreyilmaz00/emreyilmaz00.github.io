@@ -1,6 +1,6 @@
 ---
 layout: course
-title: Rotorcraft Design
+title: Rotorcraft Design (GTA)
 description: This course provides an introduction to conceptual design and analysis of a complete rotorcraft flight vehicle, including propulsion system (engine and drive), rotor system, structural concept system, and initial control system.
 
 instructor: Chance McColl
