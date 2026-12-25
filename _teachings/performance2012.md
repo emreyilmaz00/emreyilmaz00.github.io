@@ -7,7 +7,7 @@ year: 2012
 term: Spring
 location: Middle East Technical University
 time: Mondays and Wednesdays, 2:00-3:30 PM
-course_id: intro-to-performance
+course_id: intro-to-performance-12
 schedule:
   - week: 1
     date: Feb 5
