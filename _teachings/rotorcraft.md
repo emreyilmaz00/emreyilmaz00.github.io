@@ -1,12 +1,12 @@
 ---
 layout: course
-title: (Georgia Tech) Rotorcraft Design [AE-4343] (GTA)
+title: Rotorcraft Design [AE-4343] (GTA)
 description: 
 
-instructor: Chance McColl
+instructor: Georgia Institute of Technology
 year: 2022
 term: Fall
-location: Georgia Institute of Technology
+location: 
 time: 
 course_id: rotorcraft-design
 schedule: 
