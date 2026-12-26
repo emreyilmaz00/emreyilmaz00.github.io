@@ -1,7 +1,7 @@
 ---
 layout: course
-title: Introduction to Aircraft Performance [AE-172] (GTA, Lab assistant)
-description: 
+title: Introduction to Aircraft Performance 
+description: [AE-172] (GTA, Lab assistant)
 instructor: Middle East Technical University
 year: 2012
 term: Spring
@@ -21,11 +21,9 @@ schedule:
 
 ## Course Overview
 
-This course covers the foundational aspects of aircraft performance. This course provides a comprehensive introduction to aircraft performance and design. Students will:
-
+This course covers the foundational aspects of aircraft performance. This course provides a comprehensive introduction to aircraft performance and design. Students:
 - Learn elements and functions of basic aircraft configuration.
 - Learn the basic concepts of aircraft performance and design.
-
 
 ## Textbooks
 
