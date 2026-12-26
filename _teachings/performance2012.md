@@ -15,7 +15,7 @@ schedule:
     description: Overview of key concepts.
     materials:
       - name: Syllabus
-        url: https://www.ae.metu.edu.tr/under/courses/ae172.html
+        url: http://ae.metu.edu.tr/~ae172/17/AE172Spring2017SyllabusKutay.pdf
 
 ---
 
