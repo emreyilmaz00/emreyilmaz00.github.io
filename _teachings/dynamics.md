@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Dynamics 
-description: (GTA) [AE2220] 
+description: 
 instructor: Georgia Institute of Technology
 year: 2015
 term: Fall
