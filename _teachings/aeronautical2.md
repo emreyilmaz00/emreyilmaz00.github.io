@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Aeronautical Design
-description: (GTA)
+description:
 instructor: Middle East Technical University
 year: 2013
 term: Fall
