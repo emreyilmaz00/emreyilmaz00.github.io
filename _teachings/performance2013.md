@@ -15,7 +15,7 @@ schedule:
     description: Overview of the key concepts.
     materials:
       - name: Syllabus
-        url: https://www.ae.metu.edu.tr/under/courses/ae172.html
+        url: http://ae.metu.edu.tr/~ae172/17/AE172Spring2017SyllabusKutay.pdf
 
 ---
 This course covers the foundational aspects of aircraft performance. 
