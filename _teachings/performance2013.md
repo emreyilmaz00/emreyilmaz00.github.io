@@ -1,7 +1,7 @@
 ---
 layout: course
-title: Introduction to Aircraft Performance [AE-172] (GTA, Lab assistant)
-description: 
+title: Introduction to Aircraft Performance
+description: (GTA, Lab assistant) [AE-172] 
 instructor: Middle East Technical University
 year: 2013
 term: Spring
