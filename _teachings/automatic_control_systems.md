@@ -1,7 +1,7 @@
 ---
 layout: course
-title: Automatic Control Systems
-description: (GTA)
+title: Automatic Control
+description:
 instructor: Middle East Technical University
 year: 2013
 term: Spring
