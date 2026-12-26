@@ -1,7 +1,7 @@
 ---
 layout: course
-title: AE-372 Flight Mechanics (Lab Assistant)
-description: 
+title: AE-372 Flight Mechanics 
+description: (Lab Assistant)
 instructor: Middle East Technical University
 year: 2013
 term: Spring
