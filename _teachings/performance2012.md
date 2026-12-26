@@ -9,10 +9,10 @@ location: Middle East Technical University
 time: 
 course_id: intro-to-performance-12
 schedule:
-  - week: 1
-    date: Feb 5
-    topic: Introduction to Data Science
-    description: Overview of the data science workflow and key concepts.
+  - week: 0
+    date:
+    topic: Introduction 
+    description: Overview of key concepts.
     materials:
       - name: Syllabus
         url: https://www.ae.metu.edu.tr/under/courses/ae172.html
@@ -26,12 +26,6 @@ This course provides a comprehensive introduction to aircraft performance and de
 - Learn elements and functions of basic aircraft configuration.
 - Learn the basic concepts of aircraft performance and design.
 
-
-## Prerequisites
-
-- Basic programming knowledge (preferably in Python)
-- Introductory statistics
-- Comfort with basic algebra
 
 ## Textbooks
 
