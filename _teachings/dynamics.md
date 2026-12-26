@@ -1,11 +1,11 @@
 ---
 layout: course
-title: (Georgia Tech) Dynamics [AE2220] (GTA)
+title: Dynamics [AE2220] (GTA)
 description: This course covers the foundational aspects of dynamics. 
-instructor:
+instructor: Georgia Institute of Technology
 year: 2015
 term: Fall
-location:  Georgia Institute of Technology
+location:  
 time:
 course_id: dynamics-undergrad
 schedule:
