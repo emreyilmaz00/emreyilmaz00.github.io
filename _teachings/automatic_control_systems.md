@@ -1,7 +1,7 @@
 ---
 layout: course
-title: Automatic Control Systems (GTA)
-description: This course provides an introduction to classical control theory and applications.
+title: Automatic Control Systems
+description: (GTA)
 instructor: Middle East Technical University
 year: 2013
 term: Spring
@@ -18,3 +18,4 @@ schedule:
         url: https://www.ae.metu.edu.tr/under/courses/ae384.html
 
 ---
+This course provides an introduction to classical control theory and applications.
