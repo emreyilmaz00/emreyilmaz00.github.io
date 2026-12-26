@@ -1,7 +1,7 @@
 ---
 layout: course
-title: Control System Design Lab 
-description: (GTA) [AE 4525]
+title: Control System Design 
+description:
 instructor: Georgia Institute of Technology 
 year: 2014
 term: Fall
