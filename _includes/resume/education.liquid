@@ -47,16 +47,6 @@
           {% endif %}
         </div>
 
-        <!-- Column 2: location -->
-        <div class="col-12 col-md-2 text-center location-column mt-2 mt-md-0">
-          {% if content.location %}
-            <p class="location">
-              <i class="fa-solid fa-location-dot iconlocation"></i>
-              {{ content.location }}
-            </p>
-          {% endif %}
-        </div>
-
         <!-- Column 3: institution and details -->
         <div class="col-12 col-md-8 mt-2 mt-md-0">
           <h6 class="title font-weight-bold">
@@ -67,6 +57,16 @@
 
         </div>
 
+        <!-- Column 2: location -->
+        <div class="col-12 col-md-2 text-center location-column mt-2 mt-md-0">
+          {% if content.location %}
+            <p class="location">
+              <i class="fa-solid fa-location-dot iconlocation"></i>
+              {{ content.location }}
+            </p>
+          {% endif %}
+        </div>
+        
       </div>
     </li>
   {% endfor %}
