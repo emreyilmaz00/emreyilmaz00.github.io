@@ -1,11 +1,11 @@
 ---
 layout: course
-title: (METU) Aeronautical Design (GTA)
+title: Aeronautical Design (GTA)
 description: This course covers the foundational aspects of aeronautical design. 
-instructor: 
+instructor: Middle East Technical University
 year: 2012
 term: Fall
-location: Middle East Technical University
+location: 
 time: 
 course_id: data-science-fundamentals
 schedule:
