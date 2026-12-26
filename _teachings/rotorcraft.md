@@ -1,7 +1,7 @@
 ---
 layout: course
-title: Rotorcraft Design [AE-4343] (GTA)
-description: 
+title: Rotorcraft Design 
+description: (GTA) [AE-4343]
 
 instructor: Georgia Institute of Technology
 year: 2022
