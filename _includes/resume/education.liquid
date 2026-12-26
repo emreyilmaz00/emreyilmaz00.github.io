@@ -33,7 +33,7 @@
   {% for content in education %}
     <li class="list-group-item">
       <div class="row align-items-center">
-        <!-- Column 1: date col-sm3  -->
+        <!-- Column 1: date col-sm3 align-middle -->
         <div class="col-12 col-md-3 text-center date-column">
         {% if content.startDate and content.startDate != '' %}
             {% assign startDate = content.startDate | split: '-' | slice: 0, 2 | join: '.' %}
@@ -48,7 +48,7 @@
               <tr>
                 <td>
                   {% if date %}
-                    <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px"> {{ date }} </span>
+                    <span class="badge font-weight-bold danger-color-dark text-uppercase" style="min-width: 75px"> {{ date }} </span>
                   {% endif %}
                 </td>
               </tr>
