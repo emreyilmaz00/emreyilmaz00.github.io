@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Aeronautical Design
-description:
+description: 
 instructor: Middle East Technical University
 year: 2013
 term: Fall
@@ -12,6 +12,5 @@ schedule:
   - week: 0
     date:
     topic: Introduction
-    description: Overview of the key concepts.
-
+    description: Overview of the key concepts
 ---
