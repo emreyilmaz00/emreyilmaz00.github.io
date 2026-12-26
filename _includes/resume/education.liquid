@@ -43,7 +43,7 @@
             {% else %}
               {% assign date = startDate | append: ' - ' | append: endDate %}
             {% endif %}
-            <span class="badge font-weight-bold danger-color-dark text-uppercase" style="min-width: 50px">{{ date }}</span>
+            <span class="badge font-weight-bold danger-color-dark text-uppercase" style="min-width: 75px">{{ date }}</span>
           {% endif %}
         </div>
 
@@ -64,11 +64,7 @@
           </h6>
           <h6 style="font-size: 0.95rem">{{ content.institution }}</h6>
           <h6 style="font-size: 0.95rem; font-style: italic">{{ content.area }}</h6>
-          <ul class="items">
-            {% for item in content.courses %}
-              <li><span class="item">{{ item }}</span></li>
-            {% endfor %}
-          </ul>
+
         </div>
 
       </div>
