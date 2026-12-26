@@ -1,11 +1,11 @@
 ---
 layout: course
-title: (METU) Introduction to Aircraft Performance [AE-172] (GTA, Lab assistant)
-description: This course covers the foundational aspects of aircraft performance. 
-instructor: 
+title: Introduction to Aircraft Performance [AE-172] (GTA, Lab assistant)
+description: 
+instructor: Middle East Technical University
 year: 2013
 term: Spring
-location: Middle East Technical University
+location: 
 time: 
 course_id: intro-to-performance-13
 schedule:
@@ -18,3 +18,4 @@ schedule:
         url: https://www.ae.metu.edu.tr/under/courses/ae172.html
 
 ---
+This course covers the foundational aspects of aircraft performance. 
