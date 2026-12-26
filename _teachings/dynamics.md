@@ -1,7 +1,7 @@
 ---
 layout: course
-title: Dynamics [AE2220] (GTA)
-description: This course covers the foundational aspects of dynamics. 
+title: Dynamics 
+description: (GTA) [AE2220] 
 instructor: Georgia Institute of Technology
 year: 2015
 term: Fall
@@ -20,3 +20,4 @@ schedule:
 
 ---
 
+This course covers the foundational aspects of dynamics. 
