@@ -33,10 +33,8 @@
   {% for content in education %}
     <li class="list-group-item">
       <div class="row align-items-center">
-        <div class="col-12 col-sm-6 col-md-4 text-center date-column">
-        {% comment %}
-        <div class="col-xs-2 cl-sm-2 col-md-2 text-center date-column">
-        {% endcomment %}
+        <!-- Column 1: date -->
+        <div class="col-12 col-sm3 col-md-4 text-center date-column">
         {% if content.startDate and content.startDate != '' %}
             {% assign startDate = content.startDate | split: '-' | slice: 0, 2 | join: '.' %}
             {% assign endDate = content.endDate | split: '-' | slice: 0, 2 | join: '.' | default: 'Present' %}
@@ -54,6 +52,7 @@
                   {% endif %}
                 </td>
               </tr>
+              {% comment %}
               {% if content.location %}
                 <tr>
                   <td>
@@ -64,12 +63,23 @@
                   </td>
                 </tr>
               {% endif %}
+              {% endcomment %}
             </tbody>
           </table>
         </div>
-        {% comment %}
-        <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
-        {% endcomment %}        
+
+        <!-- Column 2: location -->
+        <div class="col-12 col-md-3 text-center location-column mt-2 mt-md-0">
+          {% if content.location %}
+            <p class="location">
+              <i class="fa-solid fa-location-dot iconlocation"></i>
+              {{ content.location }}
+            </p>
+          {% endif %}
+        </div>        
+
+        
+        <!-- Column 3: institution and details -->      
         <div class="col-12 col-sm-6 col-md-8 mt-2 mt-sm-0">
           <h6 class="title font-weight-bold ml-1 ml-md-4">
             <a href="{{ content.url }}">{{ content.studyType }}</a>
