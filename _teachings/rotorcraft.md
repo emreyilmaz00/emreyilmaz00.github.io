@@ -1,8 +1,10 @@
 ---
 layout: course
 title: Rotorcraft Design 
+institution: Georgia Institute of Technology
+url: https://ae.gatech.edu/sites/default/files/file/2022/12/AE%204343%20Syllabus-Rotocraft%20Design.pdf
 description: 
-instructor: Georgia Institute of Technology
+instructor: 
 year: 2022
 term: Fall
 location: 
@@ -20,4 +22,3 @@ By the end of this course, students:
 - Complete projects for sizing and sensitivity analysis
 - Complete team projects culminating in the conceptual design of a relevant rotorcraft to meet given Request for Proposal (RFP) requirements and specifications.
 
-https://ae.gatech.edu/sites/default/files/file/2022/12/AE%204343%20Syllabus-Rotocraft%20Design.pdf
