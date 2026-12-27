@@ -15,6 +15,6 @@ nav_order: 3
 
 <div class="publications">
 
-{% talks %}
+{% bibliography --file talks %}
 
 </div>
