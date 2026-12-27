@@ -8,14 +8,6 @@ term: Fall
 location: 
 time: 
 course_id: rotorcraft-design
-schedule: 
-  - week: 0
-    date: 
-    topic: Course Introduction
-    description: Overview of course structure and expectations.
-    materials:
-      - name: Syllabus
-        url: https://ae.gatech.edu/sites/default/files/file/2022/12/AE%204343%20Syllabus-Rotocraft%20Design.pdf
 
 ---
 
@@ -27,3 +19,5 @@ By the end of this course, students:
 - Develop an understanding of rotorcraft design and analysis methodology through lectures, laboratories and applications.
 - Complete projects for sizing and sensitivity analysis
 - Complete team projects culminating in the conceptual design of a relevant rotorcraft to meet given Request for Proposal (RFP) requirements and specifications.
+
+https://ae.gatech.edu/sites/default/files/file/2022/12/AE%204343%20Syllabus-Rotocraft%20Design.pdf
