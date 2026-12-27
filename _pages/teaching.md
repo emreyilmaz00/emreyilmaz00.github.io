@@ -15,9 +15,7 @@ This page displays a collection of courses for which I served as graduate teachi
 {% include courses.liquid %}
 
 
-
 {% comment %}
-
 
 ### Teaching Assistant (Georgia Tech) <br/> 
   - Rotorcraft Design <a href="https://ae.gatech.edu/sites/default/files/file/2022/12/AE%204343%20Syllabus-Rotocraft%20Design.pdf">[AE 4343]</a> (Fall'22)  
@@ -34,4 +32,5 @@ This page displays a collection of courses for which I served as graduate teachi
    - Aerospace Engineering Laboratory <a href="https://catalog.metu.edu.tr/course.php?prog=572&course_code=5720410">[AE 410]</a>
 
 {% include calendar.liquid calendar_id='test at gmail.com' timezone='Asia/Shanghai' %}
+
 {% endcomment %}
