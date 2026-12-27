@@ -9,6 +9,6 @@ year: 2013
 term: Fall
 location: 
 time: 
-course_id: data-science-fundamentals
+course_id: aero-design
 
 ---
