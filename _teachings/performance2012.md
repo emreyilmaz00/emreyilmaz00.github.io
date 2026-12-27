@@ -8,14 +8,6 @@ term: Spring
 location: 
 time: 
 course_id: intro-to-performance-12
-schedule:
-  - week: 0
-    date:
-    topic: Introduction 
-    description: Overview of key concepts.
-    materials:
-      - name: Syllabus
-        url: http://ae.metu.edu.tr/~ae172/17/AE172Spring2017SyllabusKutay.pdf
 
 ---
 
@@ -25,8 +17,5 @@ This course covers the foundational aspects of aircraft performance. This course
 - Learn elements and functions of basic aircraft configuration.
 - Learn the basic concepts of aircraft performance and design.
 
-## Textbooks
-
-- "Aircraft Performance and Design" by John D. Anderson
-- "Introduction to Flight" by John D. Anderson
+http://ae.metu.edu.tr/~ae172/17/AE172Spring2017SyllabusKutay.pdf
 
