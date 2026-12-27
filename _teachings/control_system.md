@@ -6,7 +6,7 @@ instructor:
 institution: Georgia Institute of Technology 
 year: 2014
 term: Fall
-url:
+url: https://sankar.gatech.edu/UG.Courses/AE4525.pdf
 location: 
 time:
 course_id: control-system-design-lab
