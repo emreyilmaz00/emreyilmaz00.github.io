@@ -2,15 +2,13 @@
 layout: course
 title: Aeronautical Design
 description: 
-instructor: Middle East Technical University
+institution: Middle East Technical University
+instructor: 
+url:
 year: 2013
 term: Fall
 location: 
 time: 
 course_id: data-science-fundamentals
-schedule:
-  - week: 0
-    date:
-    topic: Introduction
-    description: Overview of the key concepts
+
 ---
