@@ -4,8 +4,8 @@ title: Projects
 permalink: /projects/
 description: 
 nav: true
-nav_order: 3
-display_categories: [Research (DLR), Ph.D. (Georgia Tech), M.Sc. (METU), B.Sc. (METU)]
+nav_order: 4
+display_categories: [Research (DLR), PhD (Georgia Tech), MS (METU), BS (METU)]
 horizontal: false
 dropdown: true
 children:
