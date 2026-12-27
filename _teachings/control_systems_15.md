@@ -2,7 +2,9 @@
 layout: course
 title: Control System Design 
 description: 
-instructor: Georgia Institute of Technology 
+instructor: 
+institution: Georgia Institute of Technology 
+url: https://sankar.gatech.edu/UG.Courses/AE4525.pdf
 year: 2015
 term: Spring
 location: 
@@ -11,4 +13,3 @@ course_id: control-system-design-lab
 ---
 This course provides an introduction to control system design and its applications.
 
-https://sankar.gatech.edu/UG.Courses/AE4525.pdf
