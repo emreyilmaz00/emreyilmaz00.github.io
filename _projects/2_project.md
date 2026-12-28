@@ -4,7 +4,7 @@ title: eVTOL Aircraft
 description: Control Allocation, Hybrid-Automata, Path Planning, Contingency Planning, Flight Dynamics Modeling
 img: assets/img/evtol2.png
 importance: 3
-category: Ph.D. (Georgia Tech)
+category: PhD (Georgia Tech)
 giscus_comments: false
 related_publications: true
 toc:
