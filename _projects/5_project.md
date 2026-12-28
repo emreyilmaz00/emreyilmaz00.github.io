@@ -4,7 +4,7 @@ title: System Reliability
 description: Fault Tree Analysis, The Propagation of Statistical Moments, Resource Allocation, Augmented Lagrangian 
 img: /assets/img/fta_main.png
 importance: 5
-category: Ph.D. (Georgia Tech)
+category: PhD (Georgia Tech)
 related_publications: true
 
 ---
