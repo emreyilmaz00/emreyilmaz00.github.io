@@ -4,7 +4,7 @@ title: Quadrotor Projects
 description: Controller Design, Nonlinear Adaptive Control, Data Measurement System Design and Tests 
 img: /assets/img/quad0.jpg
 importance: 8
-category: M.Sc. (METU)
+category: MS (METU)
 giscus_comments: false
 related_publications: true
 bibliography: papers.bib
