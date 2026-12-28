@@ -92,6 +92,43 @@
     margin-top: 0 !important;
     margin-bottom: 0.35rem !important;
   }  
+
+  .cv-list .date-column table {
+    width: 100%;
+    margin: 0 !important;
+  }
+  .cv-list .date-column td {
+    text-align: center !important;
+    vertical-align: middle !important;
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+  }
+  .cv-list .date-column .badge {
+    display: inline-block;
+    margin: 0 !important;
+    vertical-align: middle !important;
+  }
+  .cv-list .date-column .location {
+    margin: 0 !important;
+  }  
+  @media (min-width: 768px) {
+    /* Narrower first column; second column takes the rest */
+    .cv-list .date-column {
+      flex: 0 0 22% !important;
+      max-width: 22% !important;
+      padding-right: 0 !important;
+    }
+    .cv-list .date-column + div {
+      flex: 1 1 0 !important;
+      max-width: none !important;
+      padding-left: 0.5rem !important;
+    }
+    /* Remove the extra indent in the second column */
+    .cv-list .date-column + div h6,
+    .cv-list .date-column + div ul {
+      margin-left: 0 !important;
+    }
+  }  
 </style> <ul class="cv-list card-text font-weight-light list-group list-group-flush"> <li class="list-group-item"> <div class="row align-items-center"> <div class="col-12 col-md-2 text-center date-column"> <table class="table-cv mx-0 mx-md-auto"> <tbody> <tr> <td> <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">2014 - 2023</span> </td> </tr> </tbody> </table> </div> <div class="col-12 col-md-8 text-center mt-2 mt-md-0"> <h6 class="title font-weight-bold cv-title"> <a href="https://www.gatech.edu/" rel="external nofollow noopener" target="_blank">PhD, Georgia Institute of Technology, Aerospace Engineering</a> </h6> <h6 class="cv-institution"></h6> <h6 class="cv-area"></h6> </div> <div class="col-12 col-md-2 text-center location-column mt-2 mt-md-0"> <p class="location"> <i class="fa-solid fa-location-dot iconlocation"></i> Atlanta, GA, USA </p> </div> </div> </li> <li class="list-group-item"> <div class="row align-items-center"> <div class="col-12 col-md-2 text-center date-column"> <table class="table-cv mx-0 mx-md-auto"> <tbody> <tr> <td> <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">2011 - 2014</span> </td> </tr> </tbody> </table> </div> <div class="col-12 col-md-8 text-center mt-2 mt-md-0"> <h6 class="title font-weight-bold cv-title"> <a href="https://www.metu.edu.tr/" rel="external nofollow noopener" target="_blank">MS, Middle East Technical University, Aerospace Engineering</a> </h6> <h6 class="cv-institution"></h6> <h6 class="cv-area"></h6> </div> <div class="col-12 col-md-2 text-center location-column mt-2 mt-md-0"> <p class="location"> <i class="fa-solid fa-location-dot iconlocation"></i> Ankara, Turkey </p> </div> </div> </li> <li class="list-group-item"> <div class="row align-items-center"> <div class="col-12 col-md-2 text-center date-column"> <table class="table-cv mx-0 mx-md-auto"> <tbody> <tr> <td> <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">2006 - 2011</span> </td> </tr> </tbody> </table> </div> <div class="col-12 col-md-8 text-center mt-2 mt-md-0"> <h6 class="title font-weight-bold cv-title"> <a href="https://www.metu.edu.tr/" rel="external nofollow noopener" target="_blank">BS, Middle East Technical University, Aerospace Engineering</a> </h6> <h6 class="cv-institution"></h6> <h6 class="cv-area"></h6> </div> <div class="col-12 col-md-2 text-center location-column mt-2 mt-md-0"> <p class="location"> <i class="fa-solid fa-location-dot iconlocation"></i> Ankara, Turkey </p> </div> </div> </li> </ul> </div> </div> <a class="anchor" id="interests"></a> <div class="card mt-3 p-3"> <h3 class="card-title font-weight-medium">Interests</h3> <div> <div class="card-text font-weight-light"> <div class="interest-item"> <i class="fa-solid fa-tag"></i> <strong>Data-Driven Aerodynamics:</strong> Deep Learning, Surrogate Modeling, Wind Tunnel Tests </div> <div class="interest-item"> <i class="fa-solid fa-tag"></i> <strong>Multi-Disciplinary Design and Optimization (MDO):</strong> eVTOL Aircraft, Advanced Air Mobility, Contingency Planning </div> <div class="interest-item"> <i class="fa-solid fa-tag"></i> <strong>Flight Dynamics and Control:</strong> Flight Dynamics Modeling, Control and Estimation, Trajectory Optimization </div> <div class="interest-item"> <i class="fa-solid fa-tag"></i> <strong>Reliability Engineering and System Safety:</strong> Uncertainty Propagation, Resource Allocation, Fault Trees </div> </div> <style>
   .interest-item {
     padding: 0.5rem 0;
