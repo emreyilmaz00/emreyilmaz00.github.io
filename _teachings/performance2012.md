@@ -6,7 +6,7 @@ institution: Middle East Technical University
 instructor:
 year: 2012
 term: Spring
-url: http://ae.metu.edu.tr/~ae172/17/AE172Spring2017SyllabusKutay.pdf
+syllabus: http://ae.metu.edu.tr/~ae172/17/AE172Spring2017SyllabusKutay.pdf
 location: 
 time: 
 course_id: intro-to-performance-12
