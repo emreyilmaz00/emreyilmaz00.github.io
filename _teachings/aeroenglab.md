@@ -1,6 +1,6 @@
 ---
 layout: course
-title: Aerospace Engineering Lab
+title: Aerospace Eng. Lab
 description: Lab Assistant
 institution: Middle East Technical University
 instructor:
