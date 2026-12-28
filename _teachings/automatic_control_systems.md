@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Automatic Control
-description: GTA/Lab Assistant
+description: Role> GTA/Lab Assistant
 institution: Middle East Technical University
 instructor:
 syllabus: https://www.ae.metu.edu.tr/under/courses/ae384.html
