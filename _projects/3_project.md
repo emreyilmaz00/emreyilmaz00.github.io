@@ -5,7 +5,7 @@ description: Deep Learning Applications to Airfoil Performance Prediction and In
 img: assets/img/whycnn.png
 redirect:
 importance: 2
-category: Ph.D. (Georgia Tech)
+category: PhD (Georgia Tech)
 related_publications: true
 toc:
   sidebar: left
