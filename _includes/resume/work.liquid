@@ -41,7 +41,9 @@
 
     <li class="list-group-item">
       <div class="row align-items-center">
-        <div class="col-12 col-sm-4 col-md-4 text-center date-column">
+
+        <!-- Column 1 -->
+        <div class="col-12 col-sm-2 col-md-4 text-center date-column">
           {% if content.startDate %}
             {% assign startDate = content.startDate | split: '-' | slice: 0, 2 | join: '.' %}
             {% assign endDate = content.endDate | split: '-' | slice: 0, 2 | join: '.' | default: 'Present' %}
@@ -60,19 +62,23 @@
                   <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">{{ date }}</span>
                 </td>
               </tr>
-              {% if content.location %}
+              <!--
+               if content.location %}
                 <tr>
                   <td>
                     <p class="location">
                       <i class="fa-solid fa-location-dot iconlocation"></i>
-                      {{ content.location }}
+                       content.location }}
                     </p>
                   </td>
                 </tr>
-              {% endif %}
+               endif %}
+            -->  
             </tbody>
           </table>
         </div>
+
+        <!-- Column 2 -->        
         <div class="col-12 col-sm-8 col-md-8 mt-2 mt-sm-0">
           <h6 class="title font-weight-bold ml-1 ml-md-4">
             <a href="{{ content.url }}">{{ content.position }}</a>
@@ -85,6 +91,26 @@
             {% endfor %}
           </ul>
         </div>
+
+        <!-- Column 3 -->
+        <!--  <div class="col-12 col-sm-2 col-md-4 text-center date-column">
+               if content.location %}
+                    <p class="location">
+                      <i class="fa-solid fa-location-dot iconlocation"></i>
+                       content.location }}
+                    </p>
+               endif %}
+        </div>
+        -->
+        <div class="col-12 col-sm-2 col-md-2 text-center location-column mt-2 mt-md-0">
+          {% if content.location %}
+            <p class="location">
+              <i class="fa-solid fa-location-dot iconlocation"></i>
+              {{ content.location }}
+            </p>
+          {% endif %}
+        </div>
+        
       </div>
     </li>
   {% endfor %}
