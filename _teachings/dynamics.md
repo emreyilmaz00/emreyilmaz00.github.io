@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Dynamics 
-description: 
+description: GTA
 institution: Georgia Institute of Technology
 instructor: 
 url: https://ae.gatech.edu/sites/default/files/file/2022/12/AE%202220%20Syllabus-Dynamics.pdf
