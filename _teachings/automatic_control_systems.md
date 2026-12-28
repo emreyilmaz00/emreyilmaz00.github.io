@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Automatic Control
-description:
+description: GTA/Lab Assistant
 instructor:
 institution: Middle East Technical University
 year: 2013
