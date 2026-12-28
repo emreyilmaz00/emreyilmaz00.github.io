@@ -4,7 +4,7 @@ title: Aeronautical Design
 description: GTA
 institution: Middle East Technical University 
 instructor: 
-url: 
+syllabus: 
 year: 2012
 term: Fall
 location: 
