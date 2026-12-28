@@ -2,7 +2,7 @@
 layout: course
 title: Aeronautical Design
 institution: Middle East Technical University 
-description:
+description: GTA
 instructor: 
 url: 
 year: 2012
