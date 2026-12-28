@@ -67,11 +67,20 @@
             {% else %}
               {% assign date = startDate | append: ' - ' | append: endDate %}
             {% endif %}
-            <span class="badge font-weight-bold danger-color-dark text-uppercase" style="min-width: 75px">{{ date }}</span>
+            <!-- span class="badge font-weight-bold danger-color-dark text-uppercase" style="min-width: 75px" date /span -->
+            <table class="table-cv mx-0 mx-md-auto">
+              <tbody>
+                <tr>
+                  <td>
+                    <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">{{ date }}</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>            
           {% endif %}
         </div>
 
-        <!-- Column 3: institution and details -->
+        <!-- Column 2: institution and details -->
         <div class="col-12 col-md-6 text-center mt-2 mt-md-0">
           <h6 class="title font-weight-bold cv-title">
             <a href="{{ content.url }}">{{ content.studyType }}</a>
@@ -80,7 +89,7 @@
           <h6 class="cv-area">{{ content.area }}</h6>
         </div>
 
-        <!-- Column 2: location -->
+        <!-- Column 3: location -->
         <div class="col-12 col-md-2 text-center location-column mt-2 mt-md-0">
           {% if content.location %}
             <p class="location">
