@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Control System Design 
-description:
+description: GTA/Lab Assistant
 instructor:
 institution: Georgia Institute of Technology 
 year: 2014
