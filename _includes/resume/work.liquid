@@ -41,7 +41,7 @@
 
     <li class="list-group-item">
       <div class="row align-items-center">
-        <div class="col-12 col-sm-6 col-md-4 text-center date-column">
+        <div class="col-12 col-sm-4 col-md-4 text-center date-column">
           {% if content.startDate %}
             {% assign startDate = content.startDate | split: '-' | slice: 0, 2 | join: '.' %}
             {% assign endDate = content.endDate | split: '-' | slice: 0, 2 | join: '.' | default: 'Present' %}
@@ -73,7 +73,7 @@
             </tbody>
           </table>
         </div>
-        <div class="col-12 col-sm-6 col-md-8 mt-2 mt-sm-0">
+        <div class="col-12 col-sm-8 col-md-8 mt-2 mt-sm-0">
           <h6 class="title font-weight-bold ml-1 ml-md-4">
             <a href="{{ content.url }}">{{ content.position }}</a>
           </h6>
