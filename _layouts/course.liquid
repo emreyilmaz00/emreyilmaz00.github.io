@@ -2,7 +2,7 @@
 layout: page
 ---
 <div class="course">
-  {% if page.institution or page.instructor or page.term or page.location or page.time %}
+  {% if page.institution or page.instructor or page.term or page.location or page.time or page.url %}
     <div class="course-info">
       {% if page.institution %}
         <p><strong>Institution:</strong> {{ page.institution }}</p>
@@ -16,6 +16,10 @@ layout: page
         <p><strong>Term:</strong> {{ page.term }}</p>
       {% endif %}
 
+      {% if page.url %}
+        <p><strong>Syllabus:</strong> {{ page.url }}</p>
+      {% endif %}
+      
       {% if page.location %}
         <p><strong>Location:</strong> {{ page.location }}</p>
       {% endif %}
