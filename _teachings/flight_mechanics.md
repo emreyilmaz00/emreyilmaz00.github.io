@@ -4,7 +4,7 @@ title: Flight Mechanics
 description: Lab Assistant
 institution: Middle East Technical University
 instructor:
-url: https://ocw.metu.edu.tr/pluginfile.php/24002/mod_resource/content/1/Syll_2017.pdf
+syllabus: https://ocw.metu.edu.tr/pluginfile.php/24002/mod_resource/content/1/Syll_2017.pdf
 year: 2013
 term: Spring
 location: 
