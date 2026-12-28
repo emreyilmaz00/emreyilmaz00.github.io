@@ -4,7 +4,7 @@ title: Advanced Air Mobility
 description: Multi Agent Path Planning, MPC, Deep RL, MuZero, Pseudospectral Methods 
 img: assets/img/traj2.png
 importance: 3
-category: Ph.D. (Georgia Tech)
+category: PhD (Georgia Tech)
 related_publications: true
 toc:
   sidebar: left
