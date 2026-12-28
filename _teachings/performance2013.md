@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Aircraft Performance
-description:
+description: GTA/Lab Assistant
 institution: Middle East Technical University
 instructor:
 year: 2013
