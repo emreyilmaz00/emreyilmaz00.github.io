@@ -2,8 +2,8 @@
 layout: course
 title: Control System Design 
 description: GTA/Lab Assistant
+institution: Georgia Institute of Technology
 instructor:
-institution: Georgia Institute of Technology 
 year: 2014
 term: Fall
 url: https://sankar.gatech.edu/UG.Courses/AE4525.pdf
