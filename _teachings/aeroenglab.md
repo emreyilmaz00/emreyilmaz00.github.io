@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Aerospace Eng. Lab
-description: Lab Assistant
+description: Role>Lab Assistant
 institution: Middle East Technical University
 instructor:
 syllabus: https://catalog.metu.edu.tr/course.php?prog=572&course_code=5720410
