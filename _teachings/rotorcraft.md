@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Rotorcraft Design 
-description: Role: GTA/Lab Assistant
+description: GTA/Lab Assistant
 institution: Georgia Institute of Technology
 instructor: 
 syllabus: https://ae.gatech.edu/sites/default/files/file/2022/12/AE%204343%20Syllabus-Rotocraft%20Design.pdf
