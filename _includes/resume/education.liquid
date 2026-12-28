@@ -1,0 +1,96 @@
+<style>
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  .cv-list,
+  .cv-list ul {
+    list-style: none !important;
+  }
+  .cv-list ul {
+    padding-left: 0 !important;
+  }
+  .cv-list li {
+    list-style: none !important;
+    background-image: none !important;
+  }
+  .cv-list li::before,
+  .cv-list li::after {
+    content: none !important;
+  }
+  .cv-list li::marker {
+    content: "" !important;
+  }
+
+  /* Consistent line spacing and margins across all screen sizes */
+  .cv-list .cv-title,
+  .cv-list .cv-institution,
+  .cv-list .cv-area {
+    line-height: 1.4 !important;
+    margin-top: 0 !important;
+    margin-bottom: 0.35rem !important;
+  }
+  .cv-list .cv-title {
+    font-size: 1rem !important;
+  }
+  .cv-list .cv-institution {
+    font-size: 0.95rem !important;
+  }
+  .cv-list .cv-area {
+    font-size: 0.95rem !important;
+    font-style: italic;
+    margin-bottom: 0 !important;
+  }
+  .cv-list .date-column .badge {
+    line-height: 1.3 !important;
+  }
+  .location-column .location {
+    font-size: 0.75rem !important;
+    line-height: 1.4 !important;
+    margin-bottom: 0 !important;
+  }
+</style>
+
+<ul class="cv-list card-text font-weight-light list-group list-group-flush">
+  {% assign education = data[1] | sort: 'startDate' | reverse %}
+  {% for content in education %}
+    <li class="list-group-item">
+      <div class="row align-items-center">
+
+        <!-- Column 1: date -->
+        <div class="col-12 col-md-2 text-center date-column">
+          {% if content.startDate and content.startDate != '' %}
+            {% assign startDate = content.startDate | split: '-' | slice: 0, 2 | join: '.' %}
+            {% assign endDate = content.endDate | split: '-' | slice: 0, 2 | join: '.' | default: 'Present' %}
+            {% if startDate == endDate %}
+              {% assign date = startDate %}
+            {% else %}
+              {% assign date = startDate | append: ' - ' | append: endDate %}
+            {% endif %}
+            <span class="badge font-weight-bold danger-color-dark text-uppercase" style="min-width: 75px">{{ date }}</span>
+          {% endif %}
+        </div>
+
+        <!-- Column 3: institution and details -->
+        <div class="col-12 col-md-8 mt-2 mt-md-0">
+          <h6 class="title font-weight-bold cv-title">
+            <a href="{{ content.url }}">{{ content.studyType }}</a>
+          </h6>
+          <h6 class="cv-institution">{{ content.institution }}</h6>
+          <h6 class="cv-area">{{ content.area }}</h6>
+        </div>
+
+        <!-- Column 2: location -->
+        <div class="col-12 col-md-2 text-center location-column mt-2 mt-md-0">
+          {% if content.location %}
+            <p class="location">
+              <i class="fa-solid fa-location-dot iconlocation"></i>
+              {{ content.location }}
+            </p>
+          {% endif %}
+        </div>
+        
+      </div>
+    </li>
+  {% endfor %}
+</ul>
