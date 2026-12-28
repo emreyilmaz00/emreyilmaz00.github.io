@@ -4,7 +4,7 @@ title: RC-UAV Projects
 description: RC-UAV Design, Building, and Flight Tests, Aerodynamic, Flight Dynamic and Propulsion System Optimization 
 img: /assets/img/dbf1.jpg
 importance: 9
-category: B.Sc. (METU)
+category: BS (METU)
 ---
 
  -Participated in radio-controlled UAV design and building projects for the student competitions, AIAA's Design Build and Fly, and EUROAVIA's Air Cargo Challenge.
