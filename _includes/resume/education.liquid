@@ -105,7 +105,7 @@
       <div class="row align-items-center">
 
         <!-- Column 1: date -->
-        <div class="col-12 col-md-2 text-center date-column">
+        <div class="col-12 col-sm-2 col-md-4 text-center date-column">
           {% if content.startDate and content.startDate != '' %}
             {% assign startDate = content.startDate | split: '-' | slice: 0, 2 | join: '.' %}
             {% assign endDate = content.endDate | split: '-' | slice: 0, 2 | join: '.' | default: 'Present' %}
@@ -114,7 +114,6 @@
             {% else %}
               {% assign date = startDate | append: ' - ' | append: endDate %}
             {% endif %}
-            <!-- span class="badge font-weight-bold danger-color-dark text-uppercase" style="min-width: 75px" date /span -->
             <table class="table-cv mx-0 mx-md-auto">
               <tbody>
                 <tr>
@@ -150,7 +149,7 @@
       </div -->
 
         <!-- Column 3: location -->
-        <div class="col-12 col-md-2 text-center location-column mt-2 mt-md-0">
+        <div class="col-12 col-sm-4 col-md-4 text-center location-column mt-2 mt-md-0">
           {% if content.location %}
             <p class="location">
               <i class="fa-solid fa-location-dot iconlocation"></i>
