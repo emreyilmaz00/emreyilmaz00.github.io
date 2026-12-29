@@ -127,14 +127,27 @@
           {% endif %}
         </div>
 
-        <!-- Column 2: institution and details -->
-        <div class="col-12 col-md-8 text-center mt-2 mt-md-0">
-          <h6 class="title font-weight-bold cv-title">
+        <!-- Column 2: institution and details -->      
+        <div class="col-12 col-sm-6 col-md-6 mt-2 mt-sm-0">
+          <h6 class="title font-weight-bold ml-1 ml-md-4">
             <a href="{{ content.url }}">{{ content.studyType }}</a>
           </h6>
-          <h6 class="cv-institution">{{ content.institution }}</h6>
-          <h6 class="cv-area">{{ content.area }}</h6>
+          <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ content.institution }}</h6>
+          <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem; font-style: italic">{{ content.area }}</h6>
+          <ul class="items ml-1 ml-md-4">
+            {% for item in content.highlights %}
+              <li><span class="item">{{ item }}</span></li>
+            {% endfor %}
+          </ul>
         </div>
+        
+        <!-- div class="col-12 col-md-8 text-center mt-2 mt-md-0">
+          <h6 class="title font-weight-bold cv-title">
+            <a href=" content.url }}"> content.studyType }}</a>
+          </h6>
+          <h6 class="cv-institution"> content.institution }}</h6>
+          <h6 class="cv-area"> content.area }}</h6>
+      </div -->
 
         <!-- Column 3: location -->
         <div class="col-12 col-md-2 text-center location-column mt-2 mt-md-0">
